@@ -11,7 +11,7 @@ public class VisibilityCheckUtil {
         boolean b = view.getLocalVisibleRect(rect);
         LogUtil.d("VisibilityCheck", view.getClass().getSimpleName()+": "+ b +"   "+view.getWidth()+view.getHeight()+"  "+rect.toString());
         if(b){
-            if(rect.width()==view.getMeasuredWidth() && rect.height()== view.getMeasuredHeight()){//这里用完全可见，也可调节比例
+            if(rect.width()==view.getMeasuredWidth() && rect.height()== view.getMeasuredHeight()){
                 return ALL_VISIBLE;
             }
             return PART_VISIBLE;
